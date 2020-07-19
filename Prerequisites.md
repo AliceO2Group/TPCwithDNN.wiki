@@ -1,6 +1,6 @@
 ## How to install the software on aliceml:
 
-Create your own virtual environment and load it: 
+//Create your own virtual environment and load it: 
 
 ```bash
 ml-create-virtualenv
