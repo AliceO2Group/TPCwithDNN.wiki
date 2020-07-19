@@ -1,6 +1,8 @@
 ## How to install the software on aliceml:
 
-//Create your own virtual environment and load it: 
+
+<!---
+Create your own virtual environment and load it: 
 
 ```bash
 ml-create-virtualenv
@@ -52,3 +54,4 @@ The parameters of the ML analysis can be configured here:
 ```
 vim database_parameters_DNN_fluctuations.yml
 ```
+-->
