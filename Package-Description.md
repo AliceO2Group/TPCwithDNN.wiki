@@ -1,5 +1,5 @@
 The training and testing routine is configured through a yaml database:
-
+```
 DNN_fluctuations:
   dirmodel: model_new_random
   dirval: validation_new_random
@@ -36,3 +36,4 @@ DNN_fluctuations:
   lossfun: mse
   metrics: mse
   adamlr: 0.001000
+```
