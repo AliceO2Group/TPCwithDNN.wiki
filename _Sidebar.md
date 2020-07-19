@@ -1,5 +1,5 @@
 [Home](Home)
 
-[Prerequisites](Installation)
+[Prerequisites](Prerequisites)
 
 [Package description and usage](Package-Description)
