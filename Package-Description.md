@@ -1,4 +1,4 @@
-The training and testing routine is configured through a yaml database:
+The training and testing routine is configured through a yaml database that can be found here https://github.com/AliceO2Group/TPCwithDNN/blob/master/tpcwithdnn/database_parameters_DNN_fluctuations.yml:
 ```
 DNN_fluctuations:
   dirmodel: model_new_random
