@@ -23,6 +23,11 @@ git clone https://github.com/ginnocen/MachineLearningHEP.git
 cd MachineLearningHEP
 pip3 install -e .
 ```
+Now also install root_numpy
+
+```
+pip3 install root_numpy
+```
 
 Now download the TPCwithDNN repository:
 
