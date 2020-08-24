@@ -3,4 +3,4 @@ run python steer_analysis.py. It will create logs/date_time directory automatica
 To see the outputs from TB, tensorboard --logdir "directory name". However, this might be slow , if one uses ssh connection.
 In this case, one can create tar.gz file of the directory by tar zcvf command and download it to your personal laptop.
 After downloading, tar zxvf and one can try tensorboard --logdir "directory name" on the laptop.
-tensorboard command tells a link (https://XXX). Just copy and paste it on your web browser. GUI will appear and one can play with it.
+"tensorboard" command will show a link. Just copy and paste it on your web browser. GUI will appear and one can play with it.
