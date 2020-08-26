@@ -4,4 +4,4 @@
 
 [Package description and usage](Package-Description)
 
-[Use of Tensor Board](Tensor-Board)
+[Use of Tensor Board](TensorBoard)
