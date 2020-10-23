@@ -1,5 +1,3 @@
-# How to use TensorBoard
-
 ## On GPU:
 ```
 python steer_analysis.py
