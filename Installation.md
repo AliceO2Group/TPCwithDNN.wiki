@@ -1,4 +1,3 @@
-## 
 ### Obtaining the package, virtual environment
 
 **NOTE:** This software has only been tested on the ALICE ML machine for the moment. It might run in other environments but the setup does only explain how to use it on this particular machine.
