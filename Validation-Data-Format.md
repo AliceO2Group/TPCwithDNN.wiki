@@ -1,4 +1,3 @@
-# Validation Data Format
 Validation data is saved as flat arrays ("columns") in a ROOT tree. This section describes the content of each column.
 
 ## Indices:
