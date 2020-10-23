@@ -28,7 +28,7 @@ From inside the virtual environment, change to `$CLONE_TOP_DIR/TPCwithDNN` where
 pip install -e .
 ```
 
-Now, you are good to go and you can run the code:
+Now, you are good to go and you can run the code! Type:
 
 ```bash
 cd tpcwithdnn/
