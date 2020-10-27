@@ -18,13 +18,6 @@ The easiest way to examine the result files is to use the interactive Jupyter no
 Alternatively, one can manually draw plots with ROOT, from `*.root` pdf maps.
 
 ### Running the notebook in aliceml via ssh
-Install Jupyter notebook inside the virtualenv (not needed once virtualenv setup updated):
-```bash
-cd TPCwithDNN/
-source load.sh
-pip install notebook
-```
-
 Enter the notebooks directory:
 ```bash
 cd notebooks/
