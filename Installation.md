@@ -26,6 +26,7 @@ From inside the virtual environment, change to `$CLONE_TOP_DIR/TPCwithDNN` where
 
 ```bash
 pip install -e .
+pip install root_pandas # Installed separately as it depends on machine-specific ROOT
 ```
 
 Now, you are good to go and you can run the code! Type:
