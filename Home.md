@@ -7,5 +7,6 @@ This page provides is meant to guide you through the package.
 - In [TensorBoard](https://github.com/saganatt/TPCwithDNN/wiki/TensorBoard) you will use TensorBoard to tune network parameters.
 - [Validation](https://github.com/saganatt/TPCwithDNN/wiki/Validation) presents instructions for creating and plotting the input and model validation data.
 - [Validation Data Format](https://github.com/saganatt/TPCwithDNN/wiki/Validation-Data-Format) lists quantities produced in the validation workflow.
+- [Validation Plots](https://github.com/saganatt/TPCwithDNN/wiki/Validation-Plots) you can see sample plots that compare models predictions.
 
 <!-- - In [Development](https://github.com/saganatt/TPCwithDNN/wiki/Development) you will learn how to contribute to the project. -->
