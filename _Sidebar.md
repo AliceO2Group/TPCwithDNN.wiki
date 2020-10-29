@@ -6,4 +6,6 @@
 
 [Use of Tensor Board](TensorBoard)
 
+[Validation](Validation)
+
 [Validation data format](Validation-Data-Format)
