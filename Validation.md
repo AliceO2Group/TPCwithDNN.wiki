@@ -10,6 +10,7 @@ In `default.yml`:
 In `database_parameters_DNN_fluctuations.yml`:
 - `diroutflattree`: where to save validation data and pdf maps
 - `dirouthistograms`: where to save validation histograms
+- `validate_model`: if the trained model (its predictions) should be evaluated as well - this and a trained model is needed to produce ND histograms and maps
 - `pdf_map_var`, `pdf_map_mean_id`: ND histograms and pdf maps will be created for the data with this map factor and mean map id when `docreatepdfmapforvariable` is set in `default.yml`
 
 ## Plotting and browsing pdf maps
@@ -25,7 +26,7 @@ cd notebooks/
 
 Launch Jupyter without browser (you will later browse on your local machine). It will print an URL with a token, copy and store this for the next step.
 ```bash
-python -m notebook --no-browser --port=<aliceml_port_number> # e.g. --port=8887
+python -m notebook --no-browser --port=8887 # Or any other reasonable port number
 ```
 
 On your local machine, tunnel the localhost to the notebook port:
@@ -36,5 +37,13 @@ ssh -N -L localhost:8888:localhost:<aliceml_port_number> <your_name>@aliceml
 You can browse the notebooks at the URL returned to you by Jupyter, just change the port number to 8888.
 
 ### Examining a pdf map with Jupyter
+First, you need to prepare a list of pdf maps to be contained in the notebook. Adjust the `makePDFMapsList()` function in the script `notebooks/makePDFMapsLists.sh`. Then, run:
+```bash
+source makePDFMapsLists.sh
+makePDFMapsList()
+```
+You should get a new file `pdfmaps.list` with paths to proper pdf files.
+
 Once you have Jupyter running according to the instructions above, you should see the `notebooks/` directory contents in the browser. Enter `model_performance_evaluation.ipynb`.
-You need to adjust the directory variables on the top. Then, follow the rest of code in the notebook.
+You need to adjust the directory variables on the top.
+Then, follow the rest of code in the notebook, adjusting any file paths as needed. You might need to adjust the cuts if there is no matching data.
