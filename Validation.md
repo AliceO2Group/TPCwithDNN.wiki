@@ -13,7 +13,7 @@ In `database_parameters_DNN_fluctuations.yml`:
 - `validate_model`: if the trained model (its predictions) should be evaluated as well - this and a trained model is needed to produce ND histograms and maps
 - `pdf_map_var`, `pdf_map_mean_id`: ND histograms and pdf maps will be created for the data with this map factor and mean map id when `docreatepdfmapforvariable` is set in `default.yml`
 
-## Plotting and browsing pdf maps
+## Plotting and browsing pdf maps and validation trees
 The easiest way to examine the result files is to use the interactive Jupyter notebook available [here](https://github.com/ehellbar/TPCwithDNN/blob/dev/notebooks/model_performance_evaluation.ipynb).
 
 Alternatively, one can manually draw plots with ROOT, from `*.root` pdf maps.
@@ -36,14 +36,27 @@ ssh -N -L localhost:8888:localhost:<aliceml_port_number> <your_name>@aliceml
 
 You can browse the notebooks at the URL returned to you by Jupyter, just change the port number to 8888.
 
-### Examining a pdf map with Jupyter
-First, you need to prepare a list of pdf maps to be contained in the notebook. Adjust the `makePDFMapsList()` function in the script `notebooks/makePDFMapsLists.sh`. Then, run:
+### Examining pdf maps and validation trees with Jupyter
+#### NOTE: This is not yet merged, you need to pull the code from [this](https://github.com/saganatt/TPCwithDNN/tree/my-ernst-dev) branch.
+
+First, you need to prepare a list of pdf maps / validation trees to be contained in the notebook.
+
+For pdf maps, adjust the `makePDFMapsList()` function in the script `notebooks/makePDFMapsLists.sh`. Then, run:
 ```bash
 source makePDFMapsLists.sh
-makePDFMapsList()
+makePDFMapsList
 ```
 You should get a new file `pdfmaps.list` with paths to proper pdf files.
 
-Once you have Jupyter running according to the instructions above, you should see the `notebooks/` directory contents in the browser. Enter `model_performance_evaluation.ipynb`.
+In case of input validation, adjust `makeValTreesList()` function in the same script and run:
+```bash
+source makePDFMapsLists.sh
+makeValTreesList
+```
+
+Once you have Jupyter running according to the instructions above, you should see the `notebooks/` directory contents in the browser. For pdf maps / model validation enter `model_performance_evaluation.ipynb`. For input data validation enter `input_data_validation.ipynb`.
+
 You need to adjust the directory variables on the top.
 Then, follow the rest of code in the notebook, adjusting any file paths as needed. You might need to adjust the cuts if there is no matching data.
+
+#### CAUTION: Validation input can be very big - better keep the default selection and do not run the whole notebook at once but only the plots of interest.
