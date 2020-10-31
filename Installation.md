@@ -10,6 +10,11 @@ git clone https://github.com/AliceO2Group/TPCwithDNN.git
 
 and you will find a new directory `TPCwithDNN`.
 
+As we use RootInteractive that depends on AliRoot, you need to build AliRoot and enter its environment:
+```bash
+alienv enter AliRoot/latest
+```
+
 To keep the `python` environment clean, we will use a virtual environment for the software setup. Dealing with that is handled by `TPCwithDNN/load.sh` and there are 3 scenarios when you type
 
 ```bash
