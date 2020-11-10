@@ -23,3 +23,20 @@ tensorboard --logdir [directory_name]
 ```
 
 Copy and paste to your web browser the TensorBoard link provided by the last command. GUI will appear and one can play with it.
+
+## Running tensorboard directly from remote server over SSH:
+
+On your PC open a new terminal and type:
+```
+ssh -N -f -L localhost:<local_machine_port_number>:localhost:<remote_machine_port_number> <user@remote_machine>
+```
+
+In a separate terminal session connect to aliceml. `cd` to `TPCwithDNN/tpcwithdnn` and type:
+```
+tensorboard --logdir=[directory_name e.g. logs/] --port <remote_machine_port_number>
+```
+
+Finally, on your PC open a web browser and type the following address in the search bar:
+```
+http://localhost:local_machine_port_number/
+```
