@@ -1,6 +1,6 @@
 ### Obtaining the package, virtual environment
 
-**NOTE:** The instructions here refer to the ALICE ML server only. You can find the instructions for the Google Cloud machines [here]() The software might run in other environments but the setup does only explain how to use it on this particular machine.
+**NOTE:** The instructions here refer to the ALICE ML server only. You can find the instructions for the Google Cloud machines [here](https://github.com/AliceO2Group/TPCwithDNN/wiki/Installation-on-Google-Cloud) The software might run in other environments but the setup does only explain how to use it on this particular machine.
 
 Change to a directory where you want to place the `TPCwithDNN` package. In there, type
 
