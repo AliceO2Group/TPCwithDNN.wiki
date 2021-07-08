@@ -1,6 +1,6 @@
 [Home](Home)
 
-[Installation](Installation)
+[Installation](Installation)<br>
 [Installation on Google Cloud](Installation-on-Google-Cloud)
 
 [Use of Tensor Board](TensorBoard)
