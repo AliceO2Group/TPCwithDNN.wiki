@@ -1,7 +1,7 @@
-## Selecting the best metrics for evaluating a model:
-This is a multi output regression problem, thus we can only train/evaluate our models using **regression** losses/metrics.
+## Selecting the best metrics for evaluating a model
+This is a multi-output regression problem, thus we can only train/evaluate our models using **regression** losses/metrics.
 
-With _tf.keras_ we have the option of using the following built in losses/metrics:
+With `tf.keras` we have the option of using the following built in losses/metrics:
 - [Accuracy](https://www.tensorflow.org/api_docs/python/tf/keras/metrics/Accuracy)
 - [RootMeanSquaredError](https://www.tensorflow.org/api_docs/python/tf/keras/metrics/RootMeanSquaredError)
 - [MeanAbsoluteError](https://www.tensorflow.org/api_docs/python/tf/keras/metrics/MeanAbsoluteError)
@@ -47,7 +47,7 @@ Overall, it is recommended to set any one of these three options as the loss whi
 - `MeanAbsoluteError` is a good choice when we want to optimize the median error i.e. there should be as many positive errors as there are negative errors.
 
 
-## Example of validation strategy:
+## Example of validation strategy
 
 - Comparing train curves of default UNet model trained on 900 events (orange) against the same model trained on 4000 events (red) using RMSE loss:
 
