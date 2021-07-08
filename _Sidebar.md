@@ -1,8 +1,7 @@
 [Home](Home)
 
 [Installation](Installation)
-
-[Package description and usage](Package-Description)
+[Installation on Google Cloud](Installation-on-Google-Cloud)
 
 [Use of Tensor Board](TensorBoard)
 
