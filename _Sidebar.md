@@ -3,7 +3,7 @@
 [Installation](Installation)<br>
 [Installation on Google Cloud](Installation-on-Google-Cloud)
 
-[Use of Tensor Board](TensorBoard)
+[TensorBoard](TensorBoard)
 
 [Validation](Validation)
 
