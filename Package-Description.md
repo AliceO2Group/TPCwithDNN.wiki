@@ -1,1 +1,0 @@
-The training and testing routine is configured through a yaml database that can be found [here](https://github.com/AliceO2Group/TPCwithDNN/blob/master/tpcwithdnn/config_model_parameters.yml).
