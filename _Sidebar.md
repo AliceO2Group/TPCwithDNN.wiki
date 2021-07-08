@@ -11,4 +11,4 @@
 
 [Validation plots](Validation-Plots)
 
-[Validation Metrics](Validation-Metrics) 
+[Validation metrics](Validation-Metrics) 
