@@ -1,6 +1,7 @@
 ### Obtaining the package, virtual environment
 
-**NOTE:** The instructions here refer to the ALICE ML server only. You can find the instructions for the Google Cloud machines [here](https://github.com/AliceO2Group/TPCwithDNN/wiki/Installation-on-Google-Cloud) The software might run in other environments but the setup does only explain how to use it on this particular machine.
+**NOTE:** The instructions here refer to the ALICE ML server only. You can find the instructions for the Google Cloud machines [here](https://github.com/AliceO2Group/TPCwithDNN/wiki/Installation-on-Google-Cloud).<br>
+The software might run in other environments but the setup does only explain how to use it on this particular machine.
 
 Change to a directory where you want to place the `TPCwithDNN` package. In there, type
 
@@ -41,14 +42,9 @@ cd tpcwithdnn/
 python steer_analysis.py
 ```
 
-You can define which step of the analysis you want to run by configuring the database:
-```bash
-vim default.yaml
-```
-The parameters of the ML analysis can be configured here:
-```bash
-vim database_parameters_DNN_fluctuations.yml
-```
+You can define which step of the analysis you want to run by configuring the database in `default.yml`.
+
+The parameters of the ML analysis can be configured in `config_model_parameters.yml`.
 
 <!---
 ## How to install the software on aliceml:
@@ -71,14 +67,8 @@ Now you are ready to run the steering script:
 cd tpcwithdnn
 python steer_analysis.py
 ```
-You can define which step of the analysis you want to run by configuring the database:
-```
-vim default.yaml
-```
-The parameters of the ML analysis can be configured here:
-```
-vim database_parameters_DNN_fluctuations.yml
-```
+You can define which step of the analysis you want to run by configuring the database in `default.yml`.
+The parameters of the ML analysis can be configured in `config_model_parameters.yml`.
 -->
 
 <!---
@@ -125,13 +115,6 @@ To run the exercise you can do:
 ```
 python steer_analysis.py
 ```
-You can define which step of the analysis you want to run by configuring the database:
-```
-vim default.yaml
-```
-The parameters of the ML analysis can be configured here:
-
-```
-vim database_parameters_DNN_fluctuations.yml
-```
+You can define which step of the analysis you want to run by configuring the database in `default.yml`.
+The parameters of the ML analysis can be configured in `config_model_parameters.yml`.
 -->
