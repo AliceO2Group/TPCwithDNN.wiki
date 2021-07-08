@@ -1,5 +1,5 @@
 ## Creating the validation data, histograms and pdf maps
-Set appropriate options in `default.yml` and `database_parameters_DNN_fluctuations.yml`.
+Set appropriate options in `default.yml` and `config_model_parameters.yml`.
 
 In `default.yml`:
 - `docreatevaldata`: whether to produce a root file with full validation data described on the [Validation Data Format](https://github.com/saganatt/TPCwithDNN/wiki/Validation-Data-Format) page; the result file is needed for other options below to work
