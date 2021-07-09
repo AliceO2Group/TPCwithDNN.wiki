@@ -7,7 +7,7 @@ In `default.yml`:
 - `docreatepdfmapforvariable`: whether to create ND histograms and pdf maps for the data specified in `config_model_parameters.yml`
 - `domergepdfmaps`: whether to merge pdf maps for different mean maps and factors into one file
 
-In `database_parameters_DNN_fluctuations.yml`:
+In `config_model_parameters.yml`:
 - `diroutflattree`: where to save validation data and pdf maps
 - `dirouthistograms`: where to save validation histograms
 - `validate_model`: if the trained model (its predictions) should be evaluated as well - this and a trained model is needed to produce ND histograms and maps
