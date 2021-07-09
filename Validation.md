@@ -4,7 +4,7 @@ Set appropriate options in `default.yml` and `config_model_parameters.yml`.
 In `default.yml`:
 - `docreatevaldata`: whether to produce a root file with full validation data described on the [Validation Data Format](https://github.com/saganatt/TPCwithDNN/wiki/Validation-Data-Format) page; the result file is needed for other options below to work
 - `docreatepdfmaps`: whether to create ND histograms (as `*.gzip` files) and pdf maps (`*.root`) for all validation data (currently: mean maps with id 0, 9, 18)
-- `docreatepdfmapforvariable`: whether to create ND histograms and pdf maps for the data specified in `database_parameters_DNN_fluctuations.yml`
+- `docreatepdfmapforvariable`: whether to create ND histograms and pdf maps for the data specified in `config_model_parameters.yml`
 - `domergepdfmaps`: whether to merge pdf maps for different mean maps and factors into one file
 
 In `database_parameters_DNN_fluctuations.yml`:
