@@ -1,5 +1,10 @@
 # Using virtualenv
 
+## Pre-requisities
+
+- `dist-utils`: `sudo apt install python3-distutils`
+- `virtualenv`: `pip install virtualenv`
+
 ## Obtaining the package
 
 Change to a directory where you want to place the `TPCwithDNN` package. In there, type
@@ -18,7 +23,7 @@ If you don't use the RootInteractive parts (notebooks with validation plots), yo
 
 ## Prepare the virtual environment
 
-To keep the `python` environment clean, we will use a virtual environment for the software setup. Dealing with that is handled by `TPCwithDNN/load.sh` and there are 3 scenarios when you type
+To keep the `python` environment clean, we will use a virtual environment for the software setup. Dealing with that is handled by `TPCwithDNN/load.sh` and there are 3 scenarios when you type:
 
 ```bash
 source load.sh # This you can actually source from anywhere
@@ -28,6 +33,8 @@ source load.sh # This you can actually source from anywhere
 2. Being inside the environment, sourcing it again will leave the environment.
 3. Outside of the environment, `source load.sh --recreate` will delete and re-install it.
 
+At the beginning of `load.sh` you can adapt the path to your system Python binary and Python version.
+
 From inside the virtual environment, change to `TPCwithDNN/` where you can find `setup.py`. To install the package with all its dependencies, run
 
 ```bash
@@ -36,7 +43,7 @@ pip install -e .
 
 # Using singularity containers
 
-In progress
+In progress.
 
 # Google Cloud
 You can find the instructions for the Google Cloud machines [here](https://github.com/AliceO2Group/TPCwithDNN/wiki/Installation-on-Google-Cloud).
