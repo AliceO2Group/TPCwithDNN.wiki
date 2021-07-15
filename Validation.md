@@ -8,9 +8,13 @@ In `default.yml`:
 - `domergepdfmaps`: whether to merge pdf maps for different mean maps and factors into one file
 
 In `config_model_parameters.yml`:
-- `diroutflattree`: where to save validation data and pdf maps
-- `dirouthistograms`: where to save validation histograms
-- `validate_model`: if the trained model (its predictions) should be evaluated as well - this and a trained model is needed to produce ND histograms and maps
+- `dirtree`: where to save validation data (ROOT tree files) and pdf maps
+- `dirhist`: where to save validation histograms
+- `nd_val_events` - number of scenarios for ND validation
+- `nd_val_partition` - where the validation scenarios should be taken from:
+    - random - sample randomly, but use mean factors of 1.0, 0.94, 1.06 only
+    - train, val, apply - train / validation / apply data
+- `nd_validate_model`: if the trained model (its predictions) should be evaluated as well - this and a trained model is needed to produce ND histograms and maps
 - `pdf_map_var`, `pdf_map_mean_id`: ND histograms and pdf maps will be created for the data with this map factor and mean map id when `docreatepdfmapforvariable` is set in `default.yml`
 
 ## Plotting and browsing pdf maps and validation trees
