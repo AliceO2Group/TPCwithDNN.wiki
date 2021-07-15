@@ -14,20 +14,20 @@ They depend on what z-side and which output dimensions from z, r, rphi were set 
 
 ## Input quantities
 
-### 3-dimensional functions
+### Quantities specified per each voxel (point in 3D map)
 - `meanSC`: mean space-charge density (fC / cm^3)
 - `flucSC`: space-charge density fluctuations = mean - random (fC / cm^3)
-
-### 1-dimensional functions
 - `z`: z, `r`: r, `phi`: phi positions (cm)
 - `derRefMeanSC`: numerical derivative of space-charge density (fC / cm^3)
-- `mean1DIDC`: mean 1D integrated digital currents (IDCs), 1 value per ms of the ion drift time; currently assumed the time of 200 ms --> 200 1D IDC values
-- `fluc1DIDC`: 1D IDCs fluctuations = mean - random
 - `meanDist{Z,R,RPhi}`: mean space-charge density z / r / rphi distribution (fC / cm^3)
 - `flucDist{Z,R,RPhi}`: space-charge density fluctuations in z / r / rphi direction = mean - random (fC / cm^3)
 - `meanCorr{Z,R,RPhi}`: mean distortion correction in z / r / rphi direction (cm)
 - `flucCorr{Z,R,RPhi}`: fluctuations of distortion correction in z / r / rphi direction (cm)
 - `derRefMeanCorr{Z,R,RPhi}`: numerical derivative of distortion corrections
+
+### Vectors
+- `mean1DIDC`: mean 1D integrated digital currents (IDCs), 1 value per ms of the ion drift time; currently assumed the time of 200 ms --> 200 1D IDC values
+- `fluc1DIDC`: 1D IDCs fluctuations = mean - random
 
 ### Scalars
 - `deltaSC`: relative space-charge density fluctuations = sum(fluctuation) / sum(mean)
@@ -35,7 +35,7 @@ They depend on what z-side and which output dimensions from z, r, rphi were set 
 - `mean0DIDC`: mean 0D integrated digital currents (IDCs), 1 value per TPC side
 - `fluc0DIDC`: 0D IDCs fluctuations = mean - random
 
-## Predicted quantities
+### Predicted quantities
 - `flucDist{Z,R,RPhi}Pred`: predicted space-charge distortion fluctuations in z / r / rphi direction (cm)
 
 ## Not added yet
@@ -50,11 +50,9 @@ They depend on what z-side and which output dimensions from z, r, rphi were set 
 
 ## Input quantities
 
-### 3-dimensional functions
+### Quantities specified per each voxel (point in 3D map)
 - `meanSC`: mean space-charge density (fC / cm^3)
 - `flucSC`: space-charge density fluctuations = mean - random (fC / cm^3)
-
-### 1-dimensional functions
 - `z`: z, `r`: r, `phi`: phi positions (cm)
 - `derRefMeanSC`: numerical derivative of space-charge density (fC / cm^3)
 - `meanDist{Z,R,RPhi}`: mean space-charge density z / r / rphi distribution (fC / cm^3)
@@ -63,5 +61,5 @@ They depend on what z-side and which output dimensions from z, r, rphi were set 
 ### Scalars
 - `deltaSC`: relative space-charge density fluctuations = sum(fluctuation) / sum(mean)
 
-## Predicted quantities
+### Predicted quantities
 - `flucDist{Z,R,RPhi}Pred`: predicted space-charge distortion fluctuations in z / r / rphi direction (cm)
