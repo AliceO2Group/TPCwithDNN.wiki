@@ -1,4 +1,8 @@
-## On GPU:
+# Introduction
+
+Tensorboard is a Tensorflow extension to conveniently compare the training performance of different neural networks, with respect to their loss and metrics. You can specify a metrics to measure the performance in `config_model_parameters.yml`, then use the instructions below to create the training logs and browse them.
+
+# On GPU:
 ```
 python steer_analysis.py
 ```
@@ -14,7 +18,7 @@ This might be slow if one uses ssh connection.
 
 In this case, one can create tar.gz file of the directory by `tar -zcvf` command and download it to your personal laptop.
 
-## On your PC:
+# On your PC:
 
 After downloading:
 ```
@@ -24,7 +28,7 @@ tensorboard --logdir [directory_name]
 
 Copy and paste to your web browser the TensorBoard link provided by the last command. GUI will appear and one can play with it.
 
-## Running tensorboard directly from remote server over SSH:
+# Running tensorboard directly from remote server over SSH:
 
 On your PC open a new terminal and type:
 ```
