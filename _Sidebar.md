@@ -7,10 +7,7 @@
 
 [TensorBoard](TensorBoard)
 
-[Validation](Validation)
-
-[Validation data format](Validation-Data-Format)
-
-[Validation plots](Validation-Plots)
-
+[Validation](Validation)<br>
+[Validation data format](Validation-Data-Format)<br>
+[Validation plots](Validation-Plots)<br>
 [Validation metrics](Validation-Metrics) 
