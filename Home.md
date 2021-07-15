@@ -1,7 +1,7 @@
-Welcome to the twiki page of the TPC calibration activity with DNN 
+TPC distortion correction with DNN and ML
 ==================
 
-This page is meant to guide you through the package.
+This wiki is meant to guide you through the package.
 - In [Installation](https://github.com/AliceO2Group/TPCwithDNN/wiki/Installation) you will find instructions for setting up your environment.
 - [Running](https://github.com/AliceO2Group/TPCwithDNN/wiki/Running-the-correction) will guide you on launching the software and configuring the algorithms.
 - In [TensorBoard](https://github.com/AliceO2Group/TPCwithDNN/wiki/TensorBoard) you will use TensorBoard to tune the network parameters.
