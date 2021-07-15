@@ -6,6 +6,8 @@ To run the correction software, inside the `tpcwithdnn/` directory type:
 python steer_analysis.py
 ```
 
+If you see some warnings about `cling::DynamicLibraryManager::loadLibrary(): libGpad.so.6.16: cannot open shared object file: No such file or directory`, they can be safely ignored.
+
 # Stages of the algorithm
 Full correction consists of 3 stages:
 - prediction of global distortion fluctuations with Boosted Decision Trees (XGBoost library)
