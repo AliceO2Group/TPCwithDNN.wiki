@@ -32,16 +32,4 @@ From inside the virtual environment, change to `TPCwithDNN` where you can find `
 
 ```bash
 pip install -e .
-pip install root_pandas # Installed separately as it depends on machine-specific ROOT
 ```
-
-Now, you are good to go and you can run the code! Type:
-
-```bash
-cd tpcwithdnn/
-python steer_analysis.py
-```
-
-You can define which step of the analysis you want to run by configuring the database in `default.yml`.
-
-The parameters of the ML analysis can be configured in `config_model_parameters.yml`.
