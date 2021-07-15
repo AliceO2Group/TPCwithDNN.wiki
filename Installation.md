@@ -1,20 +1,22 @@
-### Obtaining the package, virtual environment
+# Using virtualenv
 
-**NOTE:** The instructions here refer to the ALICE ML server only. You can find the instructions for the Google Cloud machines [here](https://github.com/AliceO2Group/TPCwithDNN/wiki/Installation-on-Google-Cloud).<br>
-The software might run in other environments but the setup does only explain how to use it on this particular machine.
+## Obtaining the package
 
 Change to a directory where you want to place the `TPCwithDNN` package. In there, type
 
 ```bash
 git clone https://github.com/AliceO2Group/TPCwithDNN.git
 ```
-
 and you will find a new directory `TPCwithDNN`.
 
-As we use RootInteractive that depends on AliRoot, you need to build AliRoot and enter its environment:
+## RootInteractive
+RootInteractive depends on AliRoot, so you need to build AliRoot (it is already built on aliceml) and enter its environment:
 ```bash
 alienv enter AliRoot/latest
 ```
+If you don't use the RootInteractive parts (notebooks with validation plots), you can process without AliRoot. You might see some warnings after launching the software but this doesn't affect the program logic.
+
+## Prepare the virtual environment
 
 To keep the `python` environment clean, we will use a virtual environment for the software setup. Dealing with that is handled by `TPCwithDNN/load.sh` and there are 3 scenarios when you type
 
@@ -26,10 +28,15 @@ source load.sh # This you can actually source from anywhere
 2. Being inside the environment, sourcing it again will leave the environment.
 3. Outside of the environment, `source load.sh --recreate` will delete and re-install it.
 
-### Installation
-
-From inside the virtual environment, change to `TPCwithDNN` where you can find `setup.py`. To install the package with all its dependencies, run
+From inside the virtual environment, change to `TPCwithDNN/` where you can find `setup.py`. To install the package with all its dependencies, run
 
 ```bash
 pip install -e .
 ```
+
+# Using singularity containers
+
+In progress
+
+# Google Cloud
+You can find the instructions for the Google Cloud machines [here](https://github.com/AliceO2Group/TPCwithDNN/wiki/Installation-on-Google-Cloud).
