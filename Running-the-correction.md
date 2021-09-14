@@ -74,9 +74,14 @@ Some parameters are available for a quick setup on the command line. You can che
 python steer_analysis.py -h
 ```
 
-# Program output
-The debug output is by default written to the console.
-
-After the training, the models are saved in the `dirmodel` directory. XGBoost models are stored in JSON format and U-Net is saved in JSON with weights in h5. `dirmodel` contains also indices of events in train / validation / apply partitions, to be picked up by ND validator if any of these partitions is chosen for ND validation.
-
-The prediction results are saved in the `dirval` directory, in a single ROOT file with histograms. These histograms are then plotted and saved in PDF files in the `dirplot` directory, if `doplot` option is specified in `default.yml`. `dirplots` contains also results of the profiling with `doprofile`.
+# Correction output
+- debug: on the console
+- models: `dirmodel`
+  - XGBoost: JSON
+  - U-Net: JSON, network weights: h5
+- predictions: `dirval`
+  - a single ROOT file with histograms
+- prediction and profile plots: `dirplot`
+- indices of events in train / validation / apply partitions: `dirmodel`
+  - the indices are picked up by ND validator if any of these partitions is chosen for the ND validation
+- `dirmodel`, `dirval`, `dirplot` are taken from `config_model_parameters.yml`
