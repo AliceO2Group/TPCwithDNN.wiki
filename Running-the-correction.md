@@ -1,5 +1,7 @@
 # Launching the program
 
+Always first enter AliRoot, and then the virtual environment.
+
 To run the correction software, inside the `tpcwithdnn/` directory type:
 
 ```bash
