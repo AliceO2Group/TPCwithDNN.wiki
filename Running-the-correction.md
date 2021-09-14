@@ -44,7 +44,8 @@ The parameters of the ML analysis can be configured in `config_model_parameters.
 ## Boosted Decision Trees
 Currently, random forest (`XGBRFRegressor`) is used. The default configuration uses the approximate 'hist' tree method, the fastest available in XGBoost.
 
-- `downsample`, `downsample_frac` - whether to use the downsampling and what fraction of data should be included after the downsampling
+- `downsample` - whether to use the downsampling
+- `downsample_npoints` - number of voxels to downsample
 - `plot_train`, `train_npoints` - whether to plot the learning curve and with how many points
 
 The remaining parameters, under the `params` section come from the XGBoost Scikit-Learn API. Their meaning is described on the [XGBoost page](https://xgboost.readthedocs.io/en/latest/python/python_api.html#xgboost.XGBRFRegressor).
