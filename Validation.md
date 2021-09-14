@@ -41,28 +41,40 @@ ssh -N -L localhost:8888:localhost:{remote_port_number} {user@remote_machine}
 You can browse the notebooks at the URL returned to you by Jupyter, just change the port number to 8888.
 
 ### Running the notebook
-<!--#### NOTE: This is not yet merged, you need to pull the code from [this](https://github.com/saganatt/TPCwithDNN/tree/my-ernst-dev) branch.-->
+<!--#### NOTE: This is not yet merged, you need to pull the code from [this](https://github.com/saganatt/TPCwithDNN/tree/my-ernst-dev) branch.
 
-First, you need to prepare a list of pdf maps<!-- / validation trees--> to be contained in the notebook.
+First, you need to prepare a list of pdf maps / validation trees to be contained in the notebook.
 
-<!--For pdf maps, a-->Adjust the `makePDFMapsList()` function in the script `notebooks/makePDFMapsLists.sh`. Then, run:
+For pdf maps, adjust the `makePDFMapsList()` function in the script `notebooks/makePDFMapsLists.sh`. Then, run:
 ```bash
 source makePDFMapsLists.sh
 makePDFMapsList
 ```
 You should get a new file `pdfmaps.list` with paths to proper pdf files.
 
-<!--
 In case of input validation, adjust `makeValTreesList()` function in the same script and run:
 ```bash
 source makePDFMapsLists.sh
 makeValTreesList
 ```
--->
 
-Once you have Jupyter running according to the instructions above, you should see the `notebooks/` directory contents in the browser. <!--For pdf maps / model validation e-->Enter `model_performance_evaluation.ipynb`.<!-- For input data validation enter `input_data_validation.ipynb`.-->
+Once you have Jupyter running according to the instructions above, you should see the `notebooks/` directory contents in the browser. For pdf maps / model validation enter `model_performance_evaluation.ipynb`. For input data validation enter `input_data_validation.ipynb`.
 
 You need to adjust the directory variables on the top.
 Then, follow the rest of code in the notebook, adjusting any file paths as needed. You might need to adjust the cuts if there is no matching data.
+-->
+
+1. Prepare a list of pdf maps to be contained in the notebook:
+   1. adjust makePDFMapsList() in TPCwithDNN/notebooks/makePDFMapsLists.sh
+   2. run:
+```bash
+source makePDFMapsLists.sh
+makePDFMapsList
+```
+
+3. You should get a new file pdfmaps.list with paths to proper pdf files
+4. Enter the notebook model_performance_evaluation.ipynb in the Jupyter web browser.
+5. You need to adjust the directory variables on the top
+6. Follow the rest of code in the notebook, adjusting any file paths as needed. You might need to adjust the cuts if there is no matching data.
 
 #### CAUTION: Validation input can be very big - better keep the default selection and do not run the whole notebook at once but only the plots of interest.
