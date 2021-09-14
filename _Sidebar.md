@@ -6,8 +6,8 @@
 [Running the correction](Running-the-correction)
 
 [TensorBoard](TensorBoard)<br>
-[Testing metrics with TensorBoard](Testing-Metrics-With-Tensorboard)
+[Testing metrics with TensorBoard](Testing-metrics-with-TensorBoard)
 
 [Validation](Validation)<br>
-[Validation data format](Validation-Data-Format)<br>
-[Validation plots](Validation-Plots)
+[Validation data format](Validation-data-format)<br>
+[Validation plots](Validation-plots)
