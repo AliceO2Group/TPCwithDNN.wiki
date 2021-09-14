@@ -2,6 +2,8 @@
 
 ## Pre-requisities
 
+- Python >= 3.6
+- NVIDIA GPU with CUDA installed
 - `dist-utils`: `sudo apt install python3-distutils`
 - `virtualenv`: `pip install virtualenv`
 
@@ -42,7 +44,7 @@ source load.sh # This you can actually source from anywhere
 2. Being inside the environment, sourcing it again will leave the environment.
 3. Outside of the environment, `source load.sh --recreate` will delete and re-install it.
 
-At the beginning of `load.sh` you can adapt the path to your system Python binary and Python version.
+At the beginning of `load.sh` you should check and adjust the paths to your CUDA and AliRoot installations.
 
 From inside the virtual environment, change to `TPCwithDNN/` where you can find `setup.py`. To install the package with all its dependencies, run
 
