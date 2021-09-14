@@ -2,27 +2,27 @@
 Set appropriate options in `default.yml` and `config_model_parameters.yml`.
 
 In `default.yml`:
-- `docreatendvaldata`: whether to produce a root file with full validation data described on the [Validation Data Format](https://github.com/saganatt/TPCwithDNN/wiki/Validation-Data-Format) page; the result file is needed for other options below to work
-- `docreatepdfmaps`: whether to create ND histograms (as `*.gzip` files) and pdf maps (`*.root`) for all validation data (currently: mean maps with id 0, 9, 18)
-- `docreatepdfmapforvariable`: whether to create ND histograms and pdf maps for the data specified in `config_model_parameters.yml`
-- `domergepdfmaps`: whether to merge pdf maps for different mean maps and factors into one file
+- `docreatendvaldata` - whether to produce a root file with full validation data described on the [Validation Data Format](https://github.com/saganatt/TPCwithDNN/wiki/Validation-Data-Format) page; the result file is needed for other options below to work
+- `docreatepdfmaps` - whether to create ND histograms (as `*.gzip` files) and pdf maps (`*.root`) for all validation data (currently: mean maps with id 0, 9, 18)
+- `docreatepdfmapforvariable` - whether to create ND histograms and pdf maps for the data specified in `config_model_parameters.yml`
+- `domergepdfmaps` - whether to merge pdf maps for different mean maps and factors into one file
 
 In `config_model_parameters.yml`:
-- `dirtree`: where to save validation data (ROOT tree files) and pdf maps
-- `dirhist`: where to save validation histograms
+- `dirtree` - where to save validation data (ROOT tree files) and pdf maps
+- `dirhist` - where to save validation histograms
 - `nd_val_events` - number of scenarios for ND validation
 - `nd_val_partition` - where the validation scenarios should be taken from:
     - random - sample randomly, but use mean factors of 1.0, 0.94, 1.06 only
     - train, val, apply - train / validation / apply data
-- `nd_validate_model`: if the trained model (its predictions) should be evaluated as well - this and a trained model is needed to produce ND histograms and maps
-- `pdf_map_var`, `pdf_map_mean_id`: ND histograms and pdf maps will be created for the data with this map factor and mean map id when `docreatepdfmapforvariable` is set in `default.yml`
+- `nd_validate_model`: if the trained model (its predictions) should be evaluated as well; required for ND histograms and maps
+- `pdf_map_var`, `pdf_map_mean_id`: ND histograms and pdf maps will be created for this variable and mean map id if `docreatepdfmapforvariable` is set in `default.yml`
 
 ## Plotting and browsing pdf maps and validation trees
 The easiest way to examine the result files is to use the interactive Jupyter notebook available [here](https://github.com/ehellbar/TPCwithDNN/blob/dev/notebooks/model_performance_evaluation.ipynb).
 
 Alternatively, one can manually draw plots with ROOT, from `*.root` pdf maps.
 
-### Running the notebook in aliceml via ssh
+### Running the notebook on remote workstation via ssh
 Enter the notebooks directory:
 ```bash
 cd notebooks/
@@ -35,30 +35,32 @@ python -m notebook --no-browser --port=8887 # Or any other reasonable port numbe
 
 On your local machine, tunnel the localhost to the notebook port:
 ```bash
-ssh -N -L localhost:8888:localhost:<aliceml_port_number> <your_name>@aliceml
+ssh -N -L localhost:8888:localhost:{remote_port_number} {user@remote_machine}
 ```
 
 You can browse the notebooks at the URL returned to you by Jupyter, just change the port number to 8888.
 
 ### Examining pdf maps and validation trees with Jupyter
-#### NOTE: This is not yet merged, you need to pull the code from [this](https://github.com/saganatt/TPCwithDNN/tree/my-ernst-dev) branch.
+<!--#### NOTE: This is not yet merged, you need to pull the code from [this](https://github.com/saganatt/TPCwithDNN/tree/my-ernst-dev) branch.-->
 
-First, you need to prepare a list of pdf maps / validation trees to be contained in the notebook.
+First, you need to prepare a list of pdf maps<!-- / validation trees--> to be contained in the notebook.
 
-For pdf maps, adjust the `makePDFMapsList()` function in the script `notebooks/makePDFMapsLists.sh`. Then, run:
+<!--For pdf maps, a-->Adjust the `makePDFMapsList()` function in the script `notebooks/makePDFMapsLists.sh`. Then, run:
 ```bash
 source makePDFMapsLists.sh
 makePDFMapsList
 ```
 You should get a new file `pdfmaps.list` with paths to proper pdf files.
 
+<!--
 In case of input validation, adjust `makeValTreesList()` function in the same script and run:
 ```bash
 source makePDFMapsLists.sh
 makeValTreesList
 ```
+-->
 
-Once you have Jupyter running according to the instructions above, you should see the `notebooks/` directory contents in the browser. For pdf maps / model validation enter `model_performance_evaluation.ipynb`. For input data validation enter `input_data_validation.ipynb`.
+Once you have Jupyter running according to the instructions above, you should see the `notebooks/` directory contents in the browser. <!--For pdf maps / model validation e-->Enter `model_performance_evaluation.ipynb`.<!-- For input data validation enter `input_data_validation.ipynb`.-->
 
 You need to adjust the directory variables on the top.
 Then, follow the rest of code in the notebook, adjusting any file paths as needed. You might need to adjust the cuts if there is no matching data.
