@@ -3,7 +3,9 @@ Set appropriate options in `default.yml` and `config_model_parameters.yml`.
 
 In `default.yml`:
 - `docreatendvaldata` - whether to produce a root file with full validation data described on the [Validation Data Format](https://github.com/saganatt/TPCwithDNN/wiki/Validation-Data-Format) page; the result file is needed for other options below to work
-- `docreatepdfmaps` - whether to create ND histograms (as `*.gzip` files) and pdf maps (`*.root`) for all validation data (currently: mean maps with id 0, 9, 18)
+- docreatepdfmaps – whether to create ND histograms (as `*.gzip` files) and pdf maps (`*.root`) for all validation data:
+  - old input (U-Net): mean with id 0, 9, 18 (scaling: 1.0, 1.1, 0.9)
+  - IDC input (BDT): mean maps with id 0, 9, 18, 27, 36 (scaling: 1.00, 1.03, 0.97, 1.06, 0.94)
 - `docreatepdfmapforvariable` - whether to create ND histograms and pdf maps for the data specified in `config_model_parameters.yml`
 - `domergepdfmaps` - whether to merge pdf maps for different mean maps and factors into one file
 
@@ -12,7 +14,7 @@ In `config_model_parameters.yml`:
 - `dirhist` - where to save validation histograms
 - `nd_val_events` - number of scenarios for ND validation
 - `nd_val_partition` - where the validation scenarios should be taken from:
-    - random - sample randomly, but use mean factors of 1.0, 0.94, 1.06 only
+    - random - sample randomly, but use only mean factors of 0.9, 1.0, 1.1 for U-Net, 0.94, 0.97, 1.0, 1.03, 1.06 for BDT data
     - train, val, apply - train / validation / apply data
 - `nd_validate_model`: if the trained model (its predictions) should be evaluated as well; required for ND histograms and maps
 - `pdf_map_var`, `pdf_map_mean_id`: ND histograms and pdf maps will be created for this variable and mean map id if `docreatepdfmapforvariable` is set in `default.yml`
