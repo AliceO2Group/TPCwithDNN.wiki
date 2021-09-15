@@ -49,6 +49,7 @@ Currently, random forest (`XGBRFRegressor`) is used. The default configuration u
 - `downsample` - whether to use the downsampling
 - `downsample_npoints` - number of voxels to downsample
 - `plot_train`, `train_npoints` - whether to plot the learning curve and with how many points
+- `num_fourier_coeffs_train`, `num_fourier_coeffs_apply` – number of Fourier coefficients to take from the 1D IDC train/apply input
 
 The remaining parameters, under the `params` section come from the XGBoost Scikit-Learn API. Their meaning is described on the [XGBoost page](https://xgboost.readthedocs.io/en/latest/python/python_api.html#xgboost.XGBRFRegressor).
 
