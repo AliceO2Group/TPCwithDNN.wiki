@@ -39,15 +39,15 @@ The parameters of the ML analysis can be configured in `config_model_parameters.
 - `dirmodel`, `dirapply`, `dirplots` - directories where the trained models, prediction results and plots should be saved (the paths can be relative)
 - `dirinput_bias`, `dirinput_nobias` - paths to directories where the biased / unbiased input datasets are stored
 - `grid_phi`, `grid_r`, `grid_z` - grid granularity, usually 90x17x17 or 180x33x33
-- `z_range` - only distortions with z_min <= z < z_max will be processed by the algorithm
-- `opt_predout` - the direction of distortions (r, rphi, z) to correct - currently only one direction can be processed at time
+- `z_range` - only space points with z_min <= z < z_max will be processed by the algorithm
+- `opt_predout` - the direction of distortions (r, rphi, z) to correct - currently only one direction can be processed at a time
 - `train_events`, `validation_events`, `apply_events` - number of events for train / validation / apply, specified separately for BDT and NN. You can specify multiple numbers, but the lists of values for train / validation / apply should be of equal length. Then, the program will run for each triple. If `doprofile` is specified, the program will output plots with prediction results (mean, std dev., mean + std dev.) gathered for each triple.
 
 ## Boosted Decision Trees
 Currently, random forest (`XGBRFRegressor`) is used. The default configuration uses the approximate 'hist' tree method, the fastest available in XGBoost.
 
 - `downsample` - whether to use the downsampling
-- `downsample_npoints` - number of voxels to downsample
+- `downsample_npoints` - number of random space points per map to downsample
 - `plot_train`, `train_npoints` - whether to plot the learning curve and with how many points
 - `num_fourier_coeffs_train`, `num_fourier_coeffs_apply` – number of Fourier coefficients to take from the 1D IDC train/apply input
 
