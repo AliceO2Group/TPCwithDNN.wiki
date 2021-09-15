@@ -85,4 +85,5 @@ python steer_analysis.py -h
 - prediction and profile plots: `dirplot`
 - indices of events in train / validation / apply partitions: `dirmodel`
   - the indices are picked up by ND validator if any of these partitions is chosen for the ND validation
+- BDT feature importance plots and debug: dirmodel
 - `dirmodel`, `dirval`, `dirplot` are taken from `config_model_parameters.yml`
