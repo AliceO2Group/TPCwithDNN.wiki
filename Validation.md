@@ -40,7 +40,7 @@ ssh -N -L localhost:8888:localhost:{remote_port_number} {user@remote_machine}
 
 You can browse the notebooks at the URL returned to you by Jupyter, just change the port number to 8888.
 
-### Running the notebook
+### Running the notebook - U-Net example
 <!--#### NOTE: This is not yet merged, you need to pull the code from [this](https://github.com/saganatt/TPCwithDNN/tree/my-ernst-dev) branch.
 
 First, you need to prepare a list of pdf maps / validation trees to be contained in the notebook.
