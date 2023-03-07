@@ -19,8 +19,6 @@ They depend on what z-side and which output dimensions from z, r, rphi were set 
 - `meanSC`: mean space-charge density (C / cm^3 / epsilon0)
 - `flucSC`: space-charge density fluctuations = mean - random (C / cm^3 / epsilon0)
 - `derRefMeanSC`: numerical derivative of space-charge density (C / cm^3 / epsilon0)
-- `meanDist{Z,R,RPhi}`: mean space-charge distortions in z / r / rphi direction (cm)
-- `flucDist{Z,R,RPhi}`: space-charge distortion fluctuations in z / r / rphi direction = random - mean (cm)
 - `meanCorr{Z,R,RPhi}`: mean distortion corrections in z / r / rphi direction (cm)
 - `flucCorr{Z,R,RPhi}`: corrections for distortion fluctuations in z / r / rphi direction (cm)
 - `derRefMeanCorr{Z,R,RPhi}`: numerical derivative of mean distortion corrections w.r.t space-charge density
@@ -29,12 +27,7 @@ They depend on what z-side and which output dimensions from z, r, rphi were set 
 - `deltaSC`: relative space-charge density fluctuations = sum(fluctuation) / sum(mean)
 - `mean0DIDC`: mean 0D integrated digital currents (IDCs), 1 value per TPC side
 - `fluc0DIDC`: 0D IDCs fluctuations = random - mean
-- `c0`: Fourier coefficient 0 of 1D IDC fluctuations Fourier transform
-
-### Vectors related to 1D IDCs, stored in a separate file
-- `mean1DIDC`: mean 1D integrated digital currents (IDCs), 1 value per ms of the ion drift time; currently assumed the time of 200 ms --> 200 1D IDC values
-- `fluc1DIDC`: 1D IDCs fluctuations = random - mean
-- `coeffs`: Fourier coefficients of 1D IDC fluctuations Fourier Transform
+- `ck_real, ck_imag`: Real and imaginary Fourier coefficients of 1D IDC fluctuations Fourier transform for frequency k
 
 ### Predicted quantities
 - `flucCorr{Z,R,RPhi}Pred`: predicted corrections for space-charge distortion fluctuations in z / r / rphi direction (cm)
