@@ -17,19 +17,12 @@ git clone https://github.com/AliceO2Group/TPCwithDNN.git
 and you will find a new directory `TPCwithDNN`.
 
 ## RootInteractive
-RootInteractive depends on AliRoot, so you need to build AliRoot (it is already built on aliceml) and enter its environment:
-```bash
-alienv enter AliRoot/latest
-```
-
+Note: Parts of RootInteractive depend on AliRoot, so you need to build and source AliRoot to use some of the features. These features are used in the processing of the validation data to create nd histograms and pdf maps.
 <!--
 If you don't use the RootInteractive parts (notebooks with validation plots), you can process without AliRoot. You might see some warnings after launching the software but this doesn't affect the program logic.
 -->
-
-NB (Ernst) July 20, 2021:
-For the time being, RootInteractive runs on tensorflow<2.4, so you should expect to encounter compatibility issues. To avoid this, please use my personal RootInteractive fork until the fixes are propagated to the RootInteractive master.
 ```
-python3 -m pip install git+https://github.com/ehellbar/RootInteractive
+python3 -m pip install git+https://github.com/miranov25/RootInteractive
 ```
 
 ## Prepare the virtual environment
