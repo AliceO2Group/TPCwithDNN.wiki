@@ -1,5 +1,5 @@
 ## Creating the validation data, histograms and pdf maps
-Set appropriate options in `default.yml` and `config_model_parameters.yml`.
+Set appropriate options in `default.yml` and `config_model_parameters.yml`. The code used to extract the validation data is put to `tpcwithdnn/idc_data_validator.py` for 1D fluctuations and to `tpcwithdnn/data_validator.py` for the old CNN part.
 
 In `default.yml`:
 - `docreatendvaldata` - whether to produce a root file with full validation data described on the [Validation Data Format](https://github.com/saganatt/TPCwithDNN/wiki/Validation-Data-Format) page; the result file is needed for other options below to work
