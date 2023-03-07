@@ -3,11 +3,14 @@ Set appropriate options in `default.yml` and `config_model_parameters.yml`.
 
 In `default.yml`:
 - `docreatendvaldata` - whether to produce a root file with full validation data described on the [Validation Data Format](https://github.com/saganatt/TPCwithDNN/wiki/Validation-Data-Format) page; the result file is needed for other options below to work
+    - the output is split into parts to be more efficient with memory. The output files can be merged with the script `tpcwithdnn/merge_validation_trees.sh`
 - docreatepdfmaps – whether to create ND histograms (as `*.gzip` files) and pdf maps (`*.root`) for all validation data:
   - old input (U-Net): mean with id 0, 9, 18 (scaling: 1.0, 1.1, 0.9)
   - IDC input (BDT): mean maps with id 0, 9, 18, 27, 36 (scaling: 1.00, 1.03, 0.97, 1.06, 0.94)
 - `docreatepdfmapforvariable` - whether to create ND histograms and pdf maps for the data specified in `config_model_parameters.yml`
 - `domergepdfmaps` - whether to merge pdf maps for different mean maps and factors into one file
+
+Note: the data created by `docreatendvaldata` can now be visualized interactively with jupyter notebooks, including interactive histogramming, e.g. with `notebooks/model_validation.ipynb`. Therefore, the part of creating pdf maps is not necessary anymore.
 
 In `config_model_parameters.yml`:
 - `dirtree` - where to save validation data (ROOT tree files) and pdf maps
