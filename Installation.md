@@ -47,7 +47,7 @@ pip install -e .
 
 # Using singularity containers
 
-Instructions on how to build the singularity container and the required software are given in the alice-tpc-offline code repository https://gitlab.cern.ch/alice-tpc-offline/alice-tpc-notes/-/blob/master/JIRA/ATO-500/machineLearning/READMECompact.md.
+Instructions on how to build the singularity container and the required software are collected in the alice-tpc-offline code repository in the directory JIRA/ATO-500/machineLearning. The following readme gives a compact summary: https://gitlab.cern.ch/alice-tpc-offline/alice-tpc-notes/-/blob/master/JIRA/ATO-500/machineLearning/READMECompact.md.
 
 # Google Cloud
 You can find the instructions for the Google Cloud machines [here](https://github.com/AliceO2Group/TPCwithDNN/wiki/Installation-on-Google-Cloud).
