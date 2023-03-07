@@ -2,7 +2,7 @@
 
 ## Pre-requisities
 
-- Python >= 3.6
+- Python >= 3.9
 - NVIDIA GPU with CUDA installed
 - `dist-utils`: `sudo apt install python3-distutils`
 - `virtualenv`: `pip install virtualenv`
