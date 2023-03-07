@@ -14,6 +14,11 @@ cling::DynamicLibraryManager::loadLibrary(): libGpad.so.6.16: cannot open shared
 ```
 they can be safely ignored.
 
+To print all available command line options, type
+```bash
+python steer_analysis.py --help
+```
+
 # Stages of the algorithm
 Full correction consists of 3 stages:
 - prediction of global distortion fluctuations with Boosted Decision Trees (XGBoost library)
@@ -38,10 +43,12 @@ The remaining options are for the [ND Validation](https://github.com/AliceO2Grou
 The parameters of the ML analysis can be configured in `config_model_parameters.yml`. Most often used arguments:
 - `dirmodel`, `dirapply`, `dirplots` - directories where the trained models, prediction results and plots should be saved (the paths can be relative)
 - `dirinput_bias`, `dirinput_nobias` - paths to directories where the biased / unbiased input datasets are stored
-- `grid_phi`, `grid_r`, `grid_z` - grid granularity, usually 90x17x17 or 180x33x33
+-- the unbiased input dataset is the original one created from MC data with the true expected density and distortion fluctuations.
+-- for the biased input dataset, the density of the random maps is constructed from existing maps, choosing randomly density z-slices and biasing them with harmonics. This method provided a more uniform distributions of relative density fluctuations across all random maps instead of the expected gaussian distribution. The method is described in https://indico.cern.ch/event/916148/contributions/3851980/attachments/2032772/3402755/Bias_presentation.pdf. This method is not used for the most recent training data. 
+- `grid_phi`, `grid_r`, `grid_z` - grid granularity, usually 180x33x33 or higher
 - `z_range` - only space points with z_min <= z < z_max will be processed by the algorithm
-- `opt_predout` - the direction of distortions (r, rphi, z) to correct - currently only one direction can be processed at a time
-- `train_events`, `validation_events`, `apply_events` - number of events for train / validation / apply, specified separately for BDT and NN. You can specify multiple numbers, but the lists of values for train / validation / apply should be of equal length. Then, the program will run for each triple. If `doprofile` is specified, the program will output plots with prediction results (mean, std dev., mean + std dev.) gathered for each triple.
+- `opt_predout` - the direction of distortions (dr, drphi, dz) to correct - currently only one direction can be processed at the same time
+- `train_events`, `validation_events`, `apply_events` - number of events for train / validation / apply, specified separately for 1D (BDT, NN) and 3D (CNN) fluctuations. You can specify multiple numbers, but the lists of values for train / validation / apply should be of equal length. Then, the program will run for each triple. If `doprofile` is specified, the program will output plots with prediction results (mean, std dev., mean + std dev.) gathered for each triple.
 
 ## Boosted Decision Trees
 Currently, random forest (`XGBRFRegressor`) is used. The default configuration uses the approximate 'hist' tree method, the fastest available in XGBoost.
