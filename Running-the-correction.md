@@ -14,7 +14,7 @@ cling::DynamicLibraryManager::loadLibrary(): libGpad.so.6.16: cannot open shared
 ```
 they can be safely ignored.
 
-To print all available command line options, type
+The parameters for running the program are defined in `default.yml`. The input data and model parameters are defined in `config_model_parameters.yml`. Some of the parameters can also be given directly via the command line when running the programm, in which case the command line value overwrites the value in the config files. To print all available command line options, type
 ```bash
 python steer_analysis.py --help
 ```
@@ -78,17 +78,12 @@ The parameters are set in `config_model_parameters.yml` under 'dnn'.
 ## ND validation
 ND validation parameters are explained in [Validation](https://github.com/AliceO2Group/TPCwithDNN/wiki/Validation).
 
-## Command line
-Some parameters are available for a quick setup on the command line. You can check them with:
-```bash
-python steer_analysis.py -h
-```
 
 # Correction output
 - debug: on the console
 - models: `dirmodel`
   - XGBoost: JSON
-  - U-Net: JSON, network weights: h5
+  - NN, U-Net: JSON, network weights: h5
 - predictions: `dirval`
   - a single ROOT file with histograms
 - prediction and profile plots: `dirplot`
