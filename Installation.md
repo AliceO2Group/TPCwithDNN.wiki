@@ -43,7 +43,6 @@ From inside the virtual environment, change to `TPCwithDNN/` where you can find 
 
 ```bash
 pip install -e .
-pip install root_numpy # Installed separately as it depends on ROOT
 ```
 
 # Using singularity containers
