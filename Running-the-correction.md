@@ -19,6 +19,24 @@ The parameters for running the program are defined in `default.yml`. The input d
 python steer_analysis.py --help
 ```
 
+### Examples for 1D fluctuation correction
+Create cached downsampled training data with random augmentation
+```
+python steer_analysis.py --steer default.yml --config config_model_parameters.yml --docache --rndaugment --cache-events 250000 --dnpoints 100
+```
+Run training with XGB model, downsampling, random augmentation, 10 FFT coefficients
+```
+python steer_analysis.py --steer default.yml --config config_model_parameters.yml --dotrain --rndaugment --ntrain1d 250000 --dnpoints 100 --xgbtype XGB --nestimators 100 --maxdepth 10 --nfouriertrain 5
+```
+Run training with XGB model, downsampling, random augmentation, using cached training data
+```
+python steer_analysis.py --steer default.yml --config config_model_parameters.yml --dotrain --rndaugment --ntrain1d 250000 --dnpoints 100 --xgbtype XGB --nestimators 100 --maxdepth 10 --nfouriertrain 5 --cache-events 250000 --cache-train
+```
+Create validation data
+```
+python steer_analysis.py --steer default.yml --config config_model_parameters.yml --docreatendvaldata --ntrain1d 250000 --dnpoints 100 --xgbtype XGB --nestimators 100 --maxdepth 10 --nfourierapply 5
+```
+
 # Stages of the algorithm
 Full correction consists of 3 stages:
 - prediction of global distortion fluctuations with Boosted Decision Trees (XGBoost library)
