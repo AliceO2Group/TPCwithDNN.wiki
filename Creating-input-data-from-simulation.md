@@ -11,10 +11,11 @@ The following steps are performed to obtain the input data used for training and
     - Hits and charge are converted into positive ions
     - Random ion drift time is chosen for position of primary ions and IBF
     - Detailed procedure described in this [presentation](https://indico.cern.ch/event/989511/contributions/4278027/attachments/2209466/3739059/sc_fluctuations_TPCMeeting.pdf)
-3) Obtain n (e.g. n=1000) space-charge density and 3D, 1D IDC maps with random density
+3) Obtain n (e.g. n=1000) space-charge density and 3D, 1D IDC maps with random density saved as TH3 histograms (density) and CalPads and vectors (3D, 1D IDCs)
 4) Obtain mean space-charge density and 3D, 1D IDC map averaging over all random maps
 5) Eventually, scale nominal mean density map by +-3%, +-6% (2 sigma, 4 sigma of the expected relative density fluctuations) to obtain larger distortion fluctuation values when pairing a random with a mean map
-6) Calculation of potentials, E-fields, distortions and corrections for all random and mean maps
+6) Calculation of potentials, E-fields, distortions and corrections for all random and mean maps from the density histograms
+    - Calculation done with [space-charge framework](https://github.com/AliceO2Group/AliceO2/blob/dev/Detectors/TPC/spacecharge)
 7) Storing final calculations as TTrees in root files (several maps in one root file)
 8) For ML studies, data from TTrees is exported into numpy arrays
     - One numpy file per variable per map
