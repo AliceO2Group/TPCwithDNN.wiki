@@ -15,7 +15,7 @@ The following steps are performed to obtain the input data used for training and
 4) Obtain mean space-charge density and 3D, 1D IDC map averaging over all random maps
 5) Eventually, scale nominal mean density map by +-3%, +-6% (2 sigma, 4 sigma of the expected relative density fluctuations) to obtain larger distortion fluctuation values when pairing a random with a mean map
 6) Calculation of potentials, E-fields, distortions and corrections for all random and mean maps from the density histograms
-    - Calculation done with [space-charge framework](https://github.com/AliceO2Group/AliceO2/blob/dev/Detectors/TPC/spacecharge)
+    - Calculation done with [O2 space-charge framework](https://github.com/AliceO2Group/AliceO2/blob/dev/Detectors/TPC/spacecharge)
 7) Storing final calculations as TTrees in root files (several maps in one root file)
 8) For ML studies, data from TTrees is exported into numpy arrays
     - One numpy file per variable per map
