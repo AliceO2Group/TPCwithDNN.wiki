@@ -3,6 +3,8 @@
 [Installation](Installation)<br>
 [Installation on Google Cloud](Installation-on-Google-Cloud)
 
+[Creating input data from simulation](Creating-input-data-from-simulation)
+
 [Running the correction](Running-the-correction)
 
 [TensorBoard](TensorBoard)<br>
